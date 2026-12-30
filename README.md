@@ -63,9 +63,21 @@ crossing the back line are out of play.
 - `game/index.html` — the entire game: inline CSS + JavaScript on a
   1280×760 canvas, `requestAnimationFrame` loop with sub-stepped physics.
   Zero external requests; works from `file://`.
-- `main.ts` — Node 22 entry that writes a short entry summary to
-  `/output/entry.txt` (falling back to `./entry.txt`).
+- `main.ts` — Node 22 hand-in entry (see below).
 - `screenshots/` — captures of the demo, throw, and scoring scenes.
+
+## Hand-in
+
+`main.ts` is the entry point the platform runs (Node 22, no
+dependencies to install). It copies `game/` and `screenshots/` from
+beside itself into the output folder (`MAKEFUN_OUTPUT_DIR`, or
+`/output` when that is unset), then builds `dossier.json` there with
+`buildDossier` from `vendor/makefun-game.ts`, passing the bounty's
+caps for text size, screenshot count/size, and game size. If the
+dossier is refused, the script prints the reason and exits non-zero;
+otherwise it logs that the parcel — game, screenshots, and dossier —
+is ready. The screenshots are the 3–4 preview captures in
+`screenshots/` (demo, throw, and scoring scenes).
 
 ## License
 
