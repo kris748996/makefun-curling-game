@@ -1,4 +1,8 @@
 // Granite & Ice — hand-in script for the make.fun curling bounty.
+// (v2 resubmission: same hand-in contract as v1; the game itself was
+// polished — drawn icons instead of emoji, clearer HUD, extra-end rule.
+// This script still writes only into the output folder, never into the
+// repo directory it lives in, so a read-only checkout is fine.)
 //
 // What this file does, in plain terms: the playable game already sits
 // next to this script as a static site under game/, with preview
